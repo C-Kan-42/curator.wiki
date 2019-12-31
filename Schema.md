@@ -11,46 +11,52 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## 'feeds'
+## `feeds`
 | **column name** | **data type** | **details** |
 | :---            |     :---:     | :---          |
 | `id`             | integer     | not null, primary key    |
-| `title`          | string      | not null, indexed, unique| 
-| `description`    | text        | not null, indexed, unique| 
-| `url`            | string      | not null, indexed, unique|
-| `created_at`     | datetime    | not null, indexed, unique|
-| `updated_at`     | datetime    | not null, indexed, unique|
+| `title`          | string      | not null| 
+| `description`    | text        | not null| 
+| `url`            | string      | not null|
+| `created_at`     | datetime    | not null|
+| `updated_at`     | datetime    | not null|
 
 
-## 'sources'
+## `sources`
 | **column name** | **data type** | **details** |
 | :---            |     :---:     | :---          |
 | `id`             | integer     | not null, primary key    |
-| `email`          | string      | not null, indexed, unique| 
-| `password_digest`| string      | not null, indexed, unique| 
-| `session_token`  | string      | not null, indexed, unique|
-| `created_at`     | string      | not null, indexed, unique|
-| `updated_at`     | string      | not null, indexed, unique|
+| `name`          | string      | not null, indexed, unique| 
+| `url`           | string      | not null, unique| 
+| `created_at`     | datetime   | not null|
+| `updated_at`     | datetime   | not null|
 
-## 'articles'
+## `articles`
 | **column name** | **data type** | **details** |
 | :---            |     :---:     | :---          |
 | `id`             | integer     | not null, primary key    |
-| `email`          | string      | not null, indexed, unique| 
-| `password_digest`| string      | not null, indexed, unique| 
-| `session_token`  | string      | not null, indexed, unique|
-| `created_at`     | string      | not null, indexed, unique|
-| `updated_at`     | string      | not null, indexed, unique|
+| `title`          | string      | not null, indexed| 
+| `author`| string      | not null| 
+| `summary`  | text     |not null|
+| `url`     | string      | not null|
+| `feed_id`     | string      | not null, foreign key |
+| `created_at`     | datetime    | not null|
+| `updated_at`     | datetime    | not null|
+
+* `feed_id` references `feeds`
 
 ## 'reads'
 | **column name** | **data type** | **details** |
 | :---            |     :---:     | :---          |
 | `id`             | integer     | not null, primary key    |
-| `email`          | string      | not null, indexed, unique| 
-| `password_digest`| string      | not null, indexed, unique| 
-| `session_token`  | string      | not null, indexed, unique|
-| `created_at`     | string      | not null, indexed, unique|
-| `updated_at`     | string      | not null, indexed, unique|
+| `read`           | boolean     | not null | 
+| `reader_id`    | string      | not null, foreign key| 
+| `article_id`   | string      | not null, foreign key|
+| `created_at`     | datetime    | not null|
+| `updated_at`     | datetime    | not null|
+
+* `reader_id` references `users`
+* `article_id` references `articles`
 
 
 
