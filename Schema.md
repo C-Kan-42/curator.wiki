@@ -3,10 +3,10 @@
 | :---            |     :---:     | :---          |
 | `id`             | integer     | not null, primary key    |
 | `email`          | string      | not null, indexed, unique| 
-| `password_digest`| string      | not null, indexed, unique| 
+| `password_digest`| string      | not null| 
 | `session_token`  | string      | not null, indexed, unique|
-| `created_at`     | datetime    | not null, indexed, unique|
-| `updated_at`     | datetim     | not null, indexed, unique|
+| `created_at`     | datetime    | not null|
+| `updated_at`     | datetim     | not null|
 
 * index on `email, unique: true`
 * index on `session_token, unique: true`
@@ -17,10 +17,11 @@
 | `id`             | integer     | not null, primary key    |
 | `title`          | string      | not null, unique| 
 | `description`    | string      | not null| 
-| `user_id`        | integer     | not null, foreign key|
+| `user_id`        | integer     | not null, indexed, foreign key|
 | `created_at`     | datetime    | not null|
 | `updated_at`     | datetime    | not null|
 * `user_id` references `users`
+* index on `user_id`
 
 ## `sources`
 | **column name** | **data type** | **details** |
