@@ -1,20 +1,20 @@
 {
   entities: {
-    chirps: {
+    feeds: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        title: "Travel",
+        user_id: 1
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        title: "Fashion",
+        user_id: 1
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        title: "Science",
+        user_id: 1
       }
     },
     users: {
@@ -53,4 +53,4 @@
     chirpForm: ["Chirp body cannot be blank"],
   },
   session: { currentUserId: 25 }
-}
+} 
