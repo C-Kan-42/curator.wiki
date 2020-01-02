@@ -15,35 +15,37 @@
 | **column name** | **data type** | **details** |
 | :---            |     :---:     | :---          |
 | `id`             | integer     | not null, primary key    |
-| `title`          | string      | not null| 
-| `description`    | text        | not null| 
-| `url`            | string      | not null|
+| `title`          | string      | not null, unique| 
+| `description`    | string      | not null| 
+| `user_id`        | integer     | not null, foreign key|
 | `created_at`     | datetime    | not null|
 | `updated_at`     | datetime    | not null|
-
+* `user_id` references `users`
 
 ## `sources`
 | **column name** | **data type** | **details** |
 | :---            |     :---:     | :---          |
-| `id`             | integer     | not null, primary key    |
-| `name`          | string      | not null, indexed, unique| 
-| `url`           | string      | not null, unique| 
+| `id`             | integer    | not null, primary key    |
+| `name`           | string     | not null, indexed, unique| 
+| `url`            | string     | not null, unique| 
+| `feed_id`        | integer    | not null, foreign key| 
 | `created_at`     | datetime   | not null|
 | `updated_at`     | datetime   | not null|
+* `feed_id` references `feeds`
 
 ## `articles`
 | **column name** | **data type** | **details** |
 | :---            |     :---:     | :---          |
 | `id`             | integer     | not null, primary key    |
 | `title`          | string      | not null, indexed| 
-| `author`| string      | not null| 
-| `summary`  | text     |not null|
-| `url`     | string      | not null|
-| `feed_id`     | string      | not null, foreign key |
+| `author`         | string      | not null| 
+| `summary`        | text     |not null|
+| `url`            | string      | not null|
+| `source_id`        | string      | not null, foreign key |
 | `created_at`     | datetime    | not null|
 | `updated_at`     | datetime    | not null|
 
-* `feed_id` references `feeds`
+* `source_id` references `sources`
 
 ## 'reads'
 | **column name** | **data type** | **details** |
