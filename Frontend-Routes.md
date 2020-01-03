@@ -8,9 +8,9 @@ Overall Component Organization:
 Frontend Routes:
 
 * `/login`
-  *`SessionForm`
+  * `SessionForm`
 * `/signup`
-  *`SessionForm`
+  * `SessionForm`
 * `/my` 
   * homepage, feed index
 * `:collectionTitle`
