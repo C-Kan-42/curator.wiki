@@ -15,9 +15,9 @@ Frontend Routes:
   * homepage, feed index
 * `:collectionTitle`
   * collection (index of articles)
-* `/subscription:subscriptionUrl
+* `/subscription:subscriptionUrl`
   * source
-* `/entry:articleUrl
+* `/entry:articleUrl`
   * article
 
 
