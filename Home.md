@@ -1,5 +1,7 @@
 Welcome to the home wiki page for Curator!
 
+[MVP List](https://github.com/C-Kan-42/curator/wiki/MVP-List)
+
 [Schema](https://github.com/C-Kan-42/curator/wiki/Schema)
 
 [Sample State](https://github.com/C-Kan-42/curator/wiki/Sample-State)
