@@ -2,13 +2,13 @@
 | **column name** | **data type** | **details** |
 | :---            |     :---:     | :---          |
 | `id`             | integer     | not null, primary key    |
-| `name`           | string      | not null, indexed       | 
+| `name`           | string      | not null                 | 
 | `email`          | string      | not null, indexed, unique| 
 | `password_digest`| string      | not null| 
 | `session_token`  | string      | not null, indexed, unique|
 | `created_at`     | datetime    | not null|
 | `updated_at`     | datetime    | not null|
-* index on `name, unique: true`
+
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
@@ -33,6 +33,28 @@
 | `created_at`     | datetime   | not null|
 | `updated_at`     | datetime   | not null|
 * `feed_id` references `feeds`
+
+## `collections`
+| **column name** | **data type** | **details** |
+| :---            |     :---:     | :---          |
+| `id`             | integer    | not null, primary key    |
+| `feed_id`        | integer    | not null, foreign key    | 
+| `source_id`      | integer    | not null, foreign key    | 
+| `created_at`     | datetime   | not null|
+| `updated_at`     | datetime   | not null|
+* `feed_id` references `feeds`
+* `source_id` references `sources`
+
+## `subscriptions`
+| **column name** | **data type** | **details** |
+| :---            |     :---:     | :---          |
+| `id`             | integer    | not null, primary key    |
+| `subscriber_id`  | integer    | not null, foreign key    | 
+| `source_id`      | integer    | not null, foreign key    | 
+| `created_at`     | datetime   | not null|
+| `updated_at`     | datetime   | not null|
+* `subscriber_id` references `users`
+* `source_id` references `sources`
 
 ## `articles`
 | **column name** | **data type** | **details** |
