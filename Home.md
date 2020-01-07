@@ -1,11 +1,13 @@
-Welcome to the home wiki page for Curator!
+# Welcome to the home wiki page for Curator!
 
-[MVP List](https://github.com/C-Kan-42/curator/wiki/MVP-List)
+Here are navigational links: 
 
-[Schema](https://github.com/C-Kan-42/curator/wiki/Schema)
+* [MVP List](https://github.com/C-Kan-42/curator/wiki/MVP-List)
 
-[Sample State](https://github.com/C-Kan-42/curator/wiki/Sample-State)
+* [Schema](https://github.com/C-Kan-42/curator/wiki/Schema)
 
-[Frontend Routes](https://github.com/C-Kan-42/curator/wiki/Frontend-Routes)
+* [Sample State](https://github.com/C-Kan-42/curator/wiki/Sample-State)
 
-[Backend Routes](https://github.com/C-Kan-42/curator/wiki/Backend-Routes)
+* [Frontend Routes](https://github.com/C-Kan-42/curator/wiki/Frontend-Routes)
+
+* [Backend Routes](https://github.com/C-Kan-42/curator/wiki/Backend-Routes)
