@@ -1,59 +1,90 @@
-{
+```javascript {
   entities: {
+    users: {
+      1: {
+        id: 1,
+        name: "Prince",
+        email: "purplerain@gmail.com",
+        createdFeedIds: [2,3]   
+      },
+      2: {
+        id: 2,
+        name: "David Bowie",
+        email: "fame@gmail.com",
+        createdFeedIds: [1] 
+      }
+    },
     feeds: {
       1: {
         id: 1,
         title: "Travel",
-        user_id: 1
+        userId: 2,
+        sourceIds: [1]
       },
       2: {
         id: 2,
         title: "Fashion",
-        user_id: 1
+        userId: 1,
+        sourceIds: [2]
       },
       3: {
         id: 3,
-        title: "Science",
-        user_id: 1
+        title: "Music",
+        userId: 1,
+        sourceIds: [3]
       }
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
+    sources: {
+      1: {
+        name: "NYT - Travel",
+        url: "https://www.nytimes.com/section/travel",
+        feedId: 1
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-      }
+      2: {
+        name: "Vogue",
+        url: "https://www.vogue.com/",
+        feedId: 2
+      },
+      3: {
+        name: "Pitchfork",
+        url: "https://pitchfork.com/",
+        feedId: 3
+      },
     },
-    chirpLikes: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
-      },
-      11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
-      },
-    }
-  },
-  ui: {
+   articles: {
+       1: {
+         title: "Crocs are out again - but were they ever 
+         in?",
+         author: "Anna Wintour",
+         summary: "Crocs may be tolerated as water 
+         shoes, or on dads. That's about it.",
+         article_url: "https://www.vogue.com/article/venus-x-balenciaga-crocs-instagram-atlanta-platform-shoes-cam-kirk-studios",
+         image_url: "https://assets.vogue.com/photos/5bc661b74ace522ddfde5f6c/master/w_1024%2Cc_limit/00-story-venus-x.jpg",
+         sourceId: 2,
+         currentUserRead: false
+       },
+       2: {
+         title: "Listen to Prince’s Newly Unearthed “I Feel for You” Demo",
+         author: "Noah Yoo",
+         summary: "An early acoustic take on the song that was later famously covered by Chaka Khan",
+         article_url: "https://pitchfork.com/news/listen-to-princes-newly-unearthed-i-feel-for-you-demo/",
+         image_url: "https://media.pitchfork.com/photos/5da9f8064ee18500086a38ee/2:1/w_790/Prince.jpg",
+         sourceId: 3,
+         currentUserRead: true
+       }
+   },
+   session: { 
+        currentUser: {
+           id: 1,
+           name: "Prince"
+        } 
+   },
+   errors: {
+       login: ["Incorrect username/password combination"],
+       feedForm: ["Feed title cannot be blank"],
+   },
+   ui: {
     loading: true/false
-  },
-  errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
-  },
-  session: { currentUserId: 25 }
+   }
 } 
 
-
-WORK IN PROGRESS
