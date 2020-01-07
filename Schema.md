@@ -63,7 +63,7 @@
 | `title`          | string      | not null, indexed| 
 | `author`         | string      | not null| 
 | `summary`        | text        |not null|
-| `article_url'    | string      | not null|
+| `article_url`    | string      | not null|
 | `image_url`      | string      | not null|
 | `source_id`      | string      | not null, foreign key |
 | `created_at`     | datetime    | not null|
