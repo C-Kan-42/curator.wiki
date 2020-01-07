@@ -3,12 +3,16 @@
 
 ## API Endpoints
 ### `users`
-* `GET` 
-* `POST`
+* `GET /api/users` 
+   *returns list of users
+* `POST /api/users`
+   *sign up a new user
 
 ### `session`
-* `POST` 
-* `DELETE`
+* `POST /api/session` 
+   *logs in a user
+* `DELETE /api/session`
+   *logs out a user
 
 ### `feeds`
 * `GET` 
