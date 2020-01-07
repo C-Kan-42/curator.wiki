@@ -15,6 +15,18 @@ All features will have:
 * Adequate and appropriate seeds to demonstrate the feature
 
 4. Feature 1: Feeds
-* Users can add sources from a publishing website or blog
+* Users can create, edit, and delete feeds
+* Users can add and organize sources to feeds
 * Users can view feeds, with a drop-down showing list of sources under a feed
-* 
+
+5. Feature 2: Sources
+* Users can subscribe to sources and add them to a feed
+* Users can view the corresponding sources when on a feed page
+
+6. Feature 3: Articles 
+* Users can view articles from the sources in the feed they're currently viewing, in chronological order from when they were published (most recent listed first)
+* The article view will display the title, author, image, article summary, and a link to the full article (original source)
+
+7. Feature 4: Reads
+* Once an article is opened, the 'read' status of article will change
+* Users can also manually mark articles as 'read', and those articles will not appear on their feed anymore
