@@ -80,7 +80,7 @@
         } 
    },
    errors: {
-       login: ["Incorrect username/password combination"],
+       session: ["Incorrect username/password combination"],
        feedForm: ["Feed title cannot be blank"],
    },
    ui: {
