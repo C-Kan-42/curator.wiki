@@ -1,19 +1,5 @@
 ```javascript {
   entities: {
-    users: {
-      1: {
-        id: 1,
-        name: "Prince",
-        email: "purplerain@gmail.com",
-        createdFeedIds: [2,3]   
-      },
-      2: {
-        id: 2,
-        name: "David Bowie",
-        email: "fame@gmail.com",
-        createdFeedIds: [1] 
-      }
-    },
     feeds: {
       1: {
         id: 1,
@@ -76,7 +62,8 @@
    session: { 
         currentUser: {
            id: 1,
-           name: "Prince"
+           name: "Prince",
+           email: "purplerain@gmail.com"
         } 
    },
    errors: {
